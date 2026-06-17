@@ -17,7 +17,7 @@ export default function Page() {
   };
 
   return (
-    <main className="max-w-screen-lg mx-auto px-4 py-8 md:py-16">
+    <main className="max-w-screen-lg mx-auto px-3 py-8 md:py-16">
       <article className="mx-auto" style={{ maxWidth: "640px" }}>
         {/* Hero */}
         <header className="mb-12">
