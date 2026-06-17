@@ -96,3 +96,4 @@ export const articleData: ArticleData = {
   ],
 };
 // tweak
+// good enough
